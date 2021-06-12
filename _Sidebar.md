@@ -1,5 +1,5 @@
 # Geral
-* [home]
+* [Home]
 * [Contribuições e Grupos de Trabalho]
 
 [home]: https://github.com/software-projetolivres/projeto-frontend-web/wiki/Home
