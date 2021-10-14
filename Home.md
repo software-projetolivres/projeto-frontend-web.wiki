@@ -3,4 +3,4 @@ O projeto Livres, em sua essência, procura juntar o produtor ao consumidor, dim
 
 O Livres opera em comunidades, onde pessoas são reunidas em um compromisso de comprar cestas de produtos de forma periódica. Antes de se associar a uma comunidade, as pessoas são direcionadas a uma pré-comunidade, onde podem realizar pedidos "avulsos", sem a necessidade de efetuar o compromisso citado. 
 
-O foco deste projeto é o trabalho que envolve as pré-comunidades, que atualmente possuem muitas etapas manuais. As seguintes seções apresentam a implementação e testes da aplicação desenvolvida em Flutter.
+O foco deste projeto é o trabalho que envolve as pré-comunidades, que atualmente possuem muitas etapas manuais. As seguintes seções apresentam a implementação e testes funcionais do frontend desenvolvido em Vue.
